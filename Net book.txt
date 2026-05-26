@@ -1,0 +1,47 @@
+net Home/howami/root
+
+
+Connecting to Your Router
+To establish a connection between an internet-capable device and your wireless router, there are several easy-to-follow steps:
+
+Londer 
+
+10:00 > 8:00
+
+
+
+Unbox your new router. Check the default username and password in the user manual or on the label on the bottom of the device.
+Check your internet connection by directly connecting the Ethernet cable to your computer or laptop.
+Connect the router to a power source and wait for it to boot up.
+Connect the Ethernet cable to your router. The port you need will usually have a different color or other indication that it is the correct one.
+The default network name should be the make and model of your router. Check your user manual if you have trouble finding it.
+You are now ready to connect to the administration interface.
+
+Using Your Router's Administration Panel 192.168.1.236
+The admin panel is where you can make adjustments to your router and wireless network. You can adjust the device's configuration or change its settings completely. The admin panel also allows you to set or change the router's default username and password.
+
+➜ Make sure you have the login credentials specific to your router model handy. You can find them on the back of your router or by searching on this website.
+
+To access the admin panel, type 192.168.1.236 into the address bar of your web browser (Chrome, Mozilla, Edge, Safari). If you receive an error message, 192.168.1.236 may not be your router's local IP. You can perform a factory reset of your device. You can check the current local IP in your computer's network settings.
+
+After successfully authenticating to 192.168.1.236 , you will be taken to the administration functions and can then change any of the available options such as the Wi-Fi password, router login credentials, Wi-Fi network name, local IP addresses of the router and users, and more.
+
+
+
+
+What is IP Address 192.168.1.236?
+192.168.1.236 is a private IP address. An IP (Internet Protocol) address is a sequence of four numbers, each ranging from 0 to 255. An IP uniquely identifies each device connected to a computer network. A private IP, or gateway IP, is different from a public IP. A public IP is the ID for your network that websites, cloud services, and other internet services use to send data packets to your home or office network. A gateway IP is the address your router uses to distribute content to devices that request it:
+
+Laptops;    
+PCs;
+Smartphones;
+Tablets;
+192.168.1.236 is your router's default gateway IP. The IP addresses that other devices on the network receive are related to it.
+
+The default private IP address is not unique to each router. Manufacturers assign the same default IP to all their routers. Gateway IP addresses are not even unique to the same brand. Some of the major manufacturers that use the IP address 192.168.1.236 as the default gateway for their devices include:
+
+Linksys;
+D-link;
+Asus;
+Netgear;
+TP-link;
